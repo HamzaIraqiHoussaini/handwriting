@@ -1,0 +1,25 @@
+[project]
+name = "handwriting"
+version = "0.1.0"
+description = "Few-shot handwriting reproduction. A frozen recognizer scores the text. The model learns the hand."
+license = "MIT"
+requires-python = ">=3.11"
+dependencies = [
+  "numpy",
+  "pillow",
+  "protobuf",
+  "pyarrow",
+  "pyyaml",
+  "sentencepiece",
+  "torch",
+  "torchvision",
+  "tqdm",
+  "transformers",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

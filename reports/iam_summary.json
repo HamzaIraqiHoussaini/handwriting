@@ -1,0 +1,28 @@
+{
+  "lines": 10321,
+  "writers": 504,
+  "splits": {
+    "train": {
+      "lines": 5462,
+      "writers": 285
+    },
+    "val": {
+      "lines": 1767,
+      "writers": 90
+    },
+    "test": {
+      "lines": 3092,
+      "writers": 129
+    }
+  },
+  "writer_disjoint": true,
+  "leaked_writers": [],
+  "alphabet_size": 79,
+  "alphabet": " !\"#&'()*+,-./0123456789:;?ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz",
+  "source": "teklia-iam-line joined to IAM lines.txt and forms.txt",
+  "matched_lines": 10321,
+  "dropped_unmatched": 7,
+  "dropped_ambiguous": 0,
+  "manifest": "data/manifest.jsonl",
+  "alphabet_file": "data/iam/alphabet.txt"
+}

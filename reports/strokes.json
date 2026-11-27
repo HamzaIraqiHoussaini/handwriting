@@ -1,0 +1,10 @@
+{
+  "checkpoint": "runs/strokes/strokes.pt",
+  "samples": 2512,
+  "writers": 198,
+  "steps": 400,
+  "last": {
+    "step": 400,
+    "loss": 0.19468384981155396
+  }
+}

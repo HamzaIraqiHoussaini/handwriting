@@ -1,0 +1,47 @@
+{
+  "writer_id": "000",
+  "target_id": "a01-003u-03",
+  "target_text": "Griffiths resolution . Mr. Foot's line will",
+  "hypothesis": "References to the United States",
+  "cer": 0.7906976744186046,
+  "wer": 1.0,
+  "references": [
+    "a01-000u-00",
+    "a01-000u-01",
+    "a01-000u-02",
+    "a01-000u-04",
+    "a01-000u-05",
+    "a01-003u-00",
+    "a01-003u-01",
+    "a01-003u-02"
+  ],
+  "adapt_loss_start": 0.705691933631897,
+  "adapt_loss_end": 0.630088746547699,
+  "writer_rank": {
+    "rank": 9,
+    "candidates": 10,
+    "scores": [
+      [
+        "016",
+        0.6536168456077576
+      ],
+      [
+        "037",
+        0.6209681034088135
+      ],
+      [
+        "031",
+        0.5843427181243896
+      ],
+      [
+        "045",
+        0.3757725954055786
+      ],
+      [
+        "007",
+        0.3346908986568451
+      ]
+    ]
+  },
+  "image": "runs/enroll/000/sample.png"
+}

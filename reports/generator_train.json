@@ -1,0 +1,12 @@
+{
+  "checkpoint": "runs/generator/generator.pt",
+  "steps": 2400,
+  "last": {
+    "step": 1200,
+    "loss": 0.15583550930023193,
+    "reconstruction": 0.008363921195268631,
+    "kl": 3.6485774517059326,
+    "diffusion": 0.14710673689842224,
+    "timestep": 8.0
+  }
+}

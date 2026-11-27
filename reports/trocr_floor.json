@@ -1,0 +1,10 @@
+{
+  "model": "microsoft/trocr-base-handwritten",
+  "split": "test",
+  "n": 3092,
+  "cer": 0.022099151680193378,
+  "wer": 0.059924806261029695,
+  "cer_lower": 0.020997636331647914,
+  "wer_lower": 0.05735440804112637,
+  "device": "mps"
+}

@@ -1,0 +1,8 @@
+{
+  "n": 1001,
+  "writers": 129,
+  "retrieval": 0.15484515484515485,
+  "chance": 0.0068071928071928075,
+  "checkpoint": "runs/style/style.pt",
+  "steps": 800
+}
